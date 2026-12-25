@@ -1,11 +1,30 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jeevanbhatt2002.github.io/eldeco-quintessence/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://jeevanbhatt2002.github.io/eldeco-quintessence/project-details.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://jeevanbhatt2002.github.io/eldeco-quintessence/location-connectivity.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jeevanbhatt2002.github.io/eldeco-quintessence/rera-information.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jeevanbhatt2002.github.io/eldeco-quintessence/faqs.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jeevanbhatt2002.github.io/eldeco-quintessence/buyer-checklist-greater-noida.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jeevanbhatt2002.github.io/eldeco-quintessence/sigma-3-greater-noida-location-guide.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://jeevanbhatt2002.github.io/eldeco-quintessence/property-documents-to-check-greater-noida.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<?xml version="1.0" encoding="UTF-8"?> 
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> 
+<url>
+  <loc>http://jeevanbhatt2002.github.io/./</loc>
+</url>
+<url>
+  <loc>http://jeevanbhatt2002.github.io/project-details.html</loc>
+</url>
+<url>
+  <loc>http://jeevanbhatt2002.github.io/location-connectivity.html</loc>
+</url>
+<url>
+  <loc>http://jeevanbhatt2002.github.io/rera-information.html</loc>
+</url>
+<url>
+  <loc>http://jeevanbhatt2002.github.io/faqs.html</loc>
+</url>
+<url>
+  <loc>http://jeevanbhatt2002.github.io/buyer-checklist-greater-noida.html</loc>
+</url>
+<url>
+  <loc>http://jeevanbhatt2002.github.io/sigma-3-greater-noida-location-guide.html</loc>
+</url>
+<url>
+  <loc>http://jeevanbhatt2002.github.io/property-documents-to-check-greater-noida.html</loc>
+</url>
+<url>
+  <loc>http://jeevanbhatt2002.github.io/</loc>
+</url>
 </urlset>
